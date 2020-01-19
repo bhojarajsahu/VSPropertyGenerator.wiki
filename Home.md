@@ -10,3 +10,5 @@ There you go. You will have list of class property generated.
 
 Please do send feedback to my email : bhojarajsahu88@live.com
 www.lazzycoder.com
+
+App Download: https://marketplace.visualstudio.com/items?itemName=BhojarajSahu.VSPropertyGenerator
